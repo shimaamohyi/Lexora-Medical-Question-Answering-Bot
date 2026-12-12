@@ -1,0 +1,39 @@
+LEXORA – PROJECT RESOURCE LINKS
+================================
+
+1. MAIN PROJECT GOOGLE DRIVE
+   Contains the project dataset, processed data, models, representations, and results.
+   https://drive.google.com/drive/folders/1RXJB-Ruh9xSUMrVw4wcN0CYayEFenAHm?usp=sharing
+
+2. DATASET
+   Cleaned MedQuAD dataset and processed data splits.
+   [https://drive.google.com/drive/folders/1Y0VyEjAAXYTLFWxo8RKNLLyI-bBITjoo]
+
+3. TRAINED MODELS & ARTIFACTS
+   Saved classification models, vectorizers, and embedding models.
+   [https://drive.google.com/drive/folders/18RCB9ZFB39QEM-XHdT-15lZASeQkadV1]
+
+4. TEXT REPRESENTATIONS
+   BoW, TF-IDF, Word2Vec, and FastText representations.
+   [https://drive.google.com/drive/folders/17OdW1KYktuYR_ORcqnBQT1fMzv3IWkfO]
+
+5. EXPERIMENTAL RESULTS
+   Classification results, retrieval evaluation, confusion matrices, and error analysis.
+   [https://drive.google.com/drive/folders/1fChloU8IIZcsR49_dF-raFVROaKqc-pE]
+
+6. GOOGLE COLAB NOTEBOOK
+  Project notebook:
+   https://colab.research.google.com/drive/1yjKnOMqO1SyH6_e-KNvgZWys8qmuLm0j?usp=sharing
+
+   Demo notebook:
+   [https://colab.research.google.com/drive/1YOQ_GuBh8ZkucsuumHJER8E3v1Tb-FQn?usp=sharing]
+
+7. FINAL PROJECT DELIVERABLES
+   Technical Report (PDF):
+   [https://drive.google.com/drive/folders/1LmLsE7LEieciWumbETn-YjDDr7TCgroD]
+
+   Presentation:
+   [https://drive.google.com/drive/folders/1cq-n_kIuuTgoYhBLIr2tevmwt7wmwhMZ]
+
+8. DEMO VIDEO
+   [https://drive.google.com/drive/folders/1BJK-LOz-r6RTU8g0sVAeBaLS6IFEEaAH]
