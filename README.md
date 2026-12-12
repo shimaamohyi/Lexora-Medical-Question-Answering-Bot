@@ -116,6 +116,34 @@ The selected TF-IDF bigram cosine retrieval model achieved:
 
 *Note: Retrieval results were calculated on 86 eligible test queries, not the entire test set.*
 
+## Project Resources
+
+All project datasets, processed files, trained models, representations, experimental results, and final deliverables are organized in the shared Google Drive.
+
+### Main Project Google Drive
+
+[Open Complete Lexora Project Folder](https://drive.google.com/drive/folders/1RXJB-Ruh9xSUMrVw4wcN0CYayEFenAHm?usp=sharing)
+
+### Individual Resource Folders
+
+- [Dataset and Processed Data](https://drive.google.com/drive/folders/1Y0VyEjAAXYTLFWxo8RKNLLyI-bBITjoo)
+- [Trained Models and Artifacts](https://drive.google.com/drive/folders/18RCB9ZFB39QEM-XHdT-15lZASeQkadV1)
+- [Text Representations](https://drive.google.com/drive/folders/17OdW1KYktuYR_ORcqnBQT1fMzv3IWkfO)
+- [Experimental Results](https://drive.google.com/drive/folders/1fChloU8IIZcsR49_dF-raFVROaKqc-pE)
+
+### Google Colab Notebooks
+
+- [Main Project Notebook](https://colab.research.google.com/drive/1yjKnOMqO1SyH6_e-KNvgZWys8qmuLm0j?usp=sharing)
+- [Interactive Demo Notebook](https://colab.research.google.com/drive/1YOQ_GuBh8ZkucsuumHJER8E3v1Tb-FQn?usp=sharing)
+
+### Final Project Deliverables
+
+- [Technical Report (PDF)](https://drive.google.com/drive/folders/1LmLsE7LEieciWumbETn-YjDDr7TCgroD)
+- [Final Presentation](https://drive.google.com/drive/folders/1cq-n_kIuuTgoYhBLIr2tevmwt7wmwhMZ)
+- [Demo Video](https://drive.google.com/drive/folders/1BJK-LOz-r6RTU8g0sVAeBaLS6IFEEaAH)
+
+For additional project resource links, refer to [links.txt](links.txt).
+
 ## Demo
 
 Lexora provides an interactive **Gradio web interface** that allows users to submit medical questions and view the predicted question type and retrieved answer.
@@ -128,9 +156,9 @@ Follow these steps to run it:
 
 **1. Open the Demo Notebook**
 
-Open the project's demo notebook using its Google Colab link:
+Open the project's demo notebook using the following link:
 
-[Open Lexora Demo Notebook in Google Colab](ADD_DEMO_COLAB_NOTEBOOK_LINK_HERE)
+[Open Lexora Demo Notebook in Google Colab](https://colab.research.google.com/drive/1YOQ_GuBh8ZkucsuumHJER8E3v1Tb-FQn?usp=sharing)
 
 **2. Set Up the Environment**
 
@@ -163,3 +191,9 @@ Open the generated URL to access the Lexora interface.
 ---
 
 **Important:** Lexora is an educational NLP project. It retrieves stored medical information and is not intended to provide medical diagnoses or replace professional medical advice.
+
+---
+
+**LEXORA — Medical Question-Answering Bot**  
+AI407 — Natural Language Processing  
+Pharos University in Alexandria
