@@ -10,7 +10,7 @@ Lexora uses a retrieval-based approach rather than generating new medical answer
 
 ## Project Overview
 
-The main goal of Lexora is to provide an interactive system that can understand the category of a medical question and retrieve a relevant answer from a structured medical Question-Answer dataset.
+The main goal of Lexora is to provide an interactive system that can understand the category of a medical question and retrieve a relevant answer from a structured medical Question–Answer dataset.
 
 The system consists of two main components:
 
@@ -120,52 +120,45 @@ The selected TF-IDF bigram cosine retrieval model achieved:
 
 Lexora provides an interactive **Gradio web interface** that allows users to submit medical questions and view the predicted question type and retrieved answer.
 
-### Run the Demo Online
+### Run the Demo Using Google Colab
 
-**Live Demo:** [Open Lexora Medical QA Assistant](ADD_YOUR_HUGGING_FACE_SPACE_URL_HERE)
+The demo was developed and executed using Google Colab.
 
-### Run the Demo Locally
+Follow these steps to run it:
 
-Follow these steps to run the application on your machine.
+**1. Open the Demo Notebook**
 
-**1. Clone the repository**
+Open the project's demo notebook using its Google Colab link:
 
-```bash
-git clone https://github.com/shimaamohyi/Lexora-Medical-Question-Answering-Bot.git
-cd Lexora-Medical-Question-Answering-Bot
-```
+[Open Lexora Demo Notebook in Google Colab](ADD_DEMO_COLAB_NOTEBOOK_LINK_HERE)
 
-**2. Install the required dependencies**
+**2. Set Up the Environment**
 
-```bash
-pip install -r requirements.txt
-```
+Open the notebook and execute the setup cells to install the required Python libraries and initialize the environment.
 
-**3. Run the Gradio application**
+**3. Load the Required Files**
 
-```bash
-python app.py
-```
+Make sure the required trained models, vectorizers, and project files are available in the locations specified by the notebook. If the notebook uses Google Drive, connect your Google account and mount Drive when prompted.
 
-**4. Open the local interface**
+**4. Run the Notebook**
 
-After the application starts, Gradio will display a local URL in the terminal, usually:
+Execute the notebook cells sequentially, from the setup and loading steps to the final Gradio application cell.
 
-```text
-http://127.0.0.1:7860
-```
+**5. Launch the Gradio Interface**
 
-Open this URL in your browser to interact with Lexora.
+Run the final cell to launch the Gradio application. When configured to create a public share link, Colab will display a Gradio URL.
 
-*Note: The local run commands assume that the final repository includes `requirements.txt` and a Gradio entry-point file named `app.py`. If the application uses a different filename or notebook-based launch process, update the command accordingly.*
+Open the generated URL to access the Lexora interface.
 
-## How to Use the Demo
+### How to Use the Demo
 
 1. Open the Lexora web interface.
 2. Enter an English medical question in the input field.
 3. Click the Analyze button.
 4. View the predicted question type and its confidence.
 5. Review the retrieved medical answer and its matching information.
+
+*Note: The Google Colab runtime must remain active while using a demo launched from that session. The generated Gradio share link is temporary and may stop working when the runtime disconnects.*
 
 ---
 
