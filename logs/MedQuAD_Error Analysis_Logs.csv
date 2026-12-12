@@ -1,0 +1,10 @@
+﻿run_id,stage,event,status,value,unit,details,source_or_output
+Notebook04_Final_Verification,Classification Error Analysis,Classification errors identified,Completed,3,errors,Three actual misclassifications extracted from final Test predictions.,classification_error_examples.csv
+Notebook04_Final_Verification,Retrieval Error Analysis,Near misses identified,Completed,20,queries,Correct answer appeared in Top-5 but was ranked below position 1.,retrieval_error_examples.csv
+Notebook04_Final_Verification,Retrieval Error Analysis,Retrieval misses identified,Completed,28,queries,No correct answer was found in the Top-5 results.,retrieval_error_examples.csv
+Notebook04_Final_Verification,Final Verification,Total errors summarized in Table 7,Completed,51,errors,3 classification errors + 20 retrieval near misses + 28 retrieval misses.,Table_7_Error_Analysis.csv
+Notebook04_Final_Verification,Table 7,Required error analysis table generated,Completed,5,error groups,"Table includes Error Type, Count, Example, and Likely Cause.",Table_7_Error_Analysis.csv; Table_7_Error_Analysis.md
+Notebook04_Final_Verification,Export,Individual error examples with likely causes saved,Completed,,,Combined classification and retrieval failure examples with likely-cause interpretations.,all_test_error_examples_with_causes.csv
+Notebook04_Final_Verification,Export,CSV Table 7 saved,Completed,,,CSV export completed in the Results directory.,Results/Table_7_Error_Analysis.csv
+Notebook04_Final_Verification,Export,Markdown Table 7 saved,Completed,,,Markdown export completed for report integration.,Results/Table_7_Error_Analysis.md
+Notebook04_Final_Verification,Run Verification,Final completion cell executed,Completed,,,Execution completed and printed the final verification summary.,Notebook 04 final completion cell
