@@ -1,4 +1,4 @@
-# Experiment Logs
+# Contributions Logs
 
 This directory stores execution and experiment logs generated during the Lexora project.
 
